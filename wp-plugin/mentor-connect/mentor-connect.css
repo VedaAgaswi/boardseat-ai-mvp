@@ -1,0 +1,4 @@
+#mc-chat { border:1px solid #ccc; padding:10px; max-width:400px; }
+#mc-messages { height:200px; overflow-y:scroll; border:1px solid #eee; margin-bottom:10px; padding:5px; }
+.mc-msg { margin-bottom:4px; }
+#mc-updates-list .mc-update { border-bottom:1px solid #eee; padding:5px 0; }
